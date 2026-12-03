@@ -1,0 +1,15 @@
+{
+  "name": "Тёплый дом — кофейня и обжарка",
+  "short_name": "Тёплый дом",
+  "description": "Кофейня с собственной обжаркой, хлебом на закваске и домашней выпечкой.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#fbf5ea",
+  "theme_color": "#fbf5ea",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
